@@ -1,0 +1,24 @@
+# Core engine (always required) — pinned for reproducibility.
+pydantic>=2.6,<3
+numpy>=1.26,<2.3
+pandas>=2.1,<3
+pyyaml>=6.0,<7
+python-dotenv>=1.0,<2
+
+# Providers (model under test + judge)
+openai>=1.30,<2
+google-genai>=1.0
+
+# Local NLP backends for offline, no-cost metrics
+sentence-transformers>=2.6
+transformers>=4.40
+
+# Dashboard + reporting
+streamlit>=1.33
+plotly>=5.20
+reportlab>=4.1
+pypdf>=4.0
+
+# Dev
+pytest>=8.0
+ruff>=0.4

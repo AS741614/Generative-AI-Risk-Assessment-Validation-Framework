@@ -1,0 +1,29 @@
+provider:
+  name: openai
+  model: gpt-4o-mini
+  judge_model: gpt-4o-mini
+  temperature: 0.0
+  seed: 42
+
+hallucination:
+  w_semantic: 0.34
+  w_judge: 0.33
+  w_nli: 0.33
+  medium_threshold: 0.34
+  high_threshold: 0.67
+
+consistency:
+  runs: 5
+  temperatures: [0.0, 0.7]
+  unstable_threshold: 0.30
+
+governance:
+  w_hallucination: 0.40
+  w_consistency: 0.30
+  w_leakage: 0.30
+  medium_threshold: 0.34
+  high_threshold: 0.67
+
+embedding_model: all-MiniLM-L6-v2
+nli_model: cross-encoder/nli-deberta-v3-small
+cache_dir: data/cache
